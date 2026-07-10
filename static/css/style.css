@@ -1,3 +1,10 @@
+@import url("navbar.css");
+@import url("hero.css");
+@import url("buttons.css");
+@import url("features.css");
+@import url("footer.css");
+@import url("responsive.css");
+
 /* Reset browser default spacing */
 * {
   margin: 0;
@@ -16,9 +23,7 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-
   background: #2563eb;
-
   padding: 20px 60px;
 }
 
@@ -57,90 +62,56 @@ body {
 
 .hero {
   display: flex;
-
   justify-content: space-between;
-
   align-items: center;
-
   padding: 80px 60px;
 }
 
-.hero-content{
-
-    width:50%;
-
+.hero-content {
+  width: 50%;
 }
 
-.hero-content h1{
-
-    font-size:48px;
-
-    color:#1e293b;
-
-    margin-bottom:20px;
-
+.hero-content h1 {
+  font-size: 48px;
+  color: #1e293b;
+  margin-bottom: 20px;
 }
 
-.hero-content p{
-
-    font-size:20px;
-
-    color:#555;
-
-    line-height:1.6;
-
+.hero-content p {
+  font-size: 20px;
+  color: #555;
+  line-height: 1.6;
 }
 
-.hero-buttons{
-
-    margin-top:30px;
-
+.hero-buttons {
+  margin-top: 30px;
 }
 
-.btn{
-
-    text-decoration:none;
-
-    padding:14px 30px;
-
-    border-radius:8px;
-
-    font-weight:bold;
-
-    display:inline-block;
-
-    margin-right:15px;
-
+.btn {
+  text-decoration: none;
+  padding: 14px 30px;
+  border-radius: 8px;
+  font-weight: bold;
+  display: inline-block;
+  margin-right: 15px;
 }
 
-.primary-btn{
-
-    background:#2563eb;
-
-    color:white;
-
+.primary-btn {
+  background: #2563eb;
+  color: white;
 }
 
-.secondary-btn{
-
-    border:2px solid #2563eb;
-
-    color:#2563eb;
-
+.secondary-btn {
+  border: 2px solid #2563eb;
+  color: #2563eb;
 }
 
-.hero-image{
-
-    width:45%;
-
-    text-align:center;
-
+.hero-image {
+  width: 45%;
+  text-align: center;
 }
 
-.hero-image img{
-
-    width:100%;
-
-    max-width:450px;
-
+.hero-image img {
+  width: 100%;
+  max-width: 450px;
 }

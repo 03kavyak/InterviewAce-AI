@@ -1,50 +1,74 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>AI Interview Preparation Platform</title>
 
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
-</head>
-<body>
-
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/style.css') }}"
+    />
+  </head>
+  <body>
     {% include 'components/navbar.html' %}
 
+    <!-- Hero section-->
     <section class="hero">
-
-    <div class="hero-content">
-
+      <div class="hero-content">
         <h1>Ace Your Dream Interview with AI</h1>
 
         <p>
-            Practice mock interviews, analyze your resume,
-            improve your skills and prepare confidently
-            for your dream job.
+          Practice mock interviews, analyze your resume, improve your skills and
+          prepare confidently for your dream job.
         </p>
 
         <div class="hero-buttons">
+          <a href="/register" class="btn primary-btn"> Get Started </a>
 
-            <a href="/register" class="btn primary-btn">
-                Get Started
-            </a>
+          <a href="#features" class="btn secondary-btn"> Learn More </a>
+        </div>
+      </div>
 
-            <a href="#features" class="btn secondary-btn">
-                Learn More
-            </a>
+      <div class="hero-image">
+        <img
+          src="{{ url_for('static', filename='images/interview.png') }}"
+          alt="Interview Illustration"
+        />
+      </div>
+    </section>
+    
+    <!--Feature section-->
+    <section class="features" id="features">
+      <h2>Why Choose Our Platform?</h2>
 
+      <div class="features-container">
+        <div class="feature-card">
+          <div class="icon">📄</div>
+          <h3>Resume Analyzer</h3>
+          <p>Upload your resume and receive an ATS score with suggestions.</p>
         </div>
 
-    </div>
+        <div class="feature-card">
+          <div class="icon">🤖</div>
+          <h3>AI Mock Interview</h3>
+          <p>Practice HR and technical interviews with AI-powered feedback.</p>
+        </div>
 
-    <div class="hero-image">
+        <div class="feature-card">
+          <div class="icon">📊</div>
+          <h3>Skill Gap Analysis</h3>
+          <p>
+            Discover missing skills and get personalized learning suggestions.
+          </p>
+        </div>
 
-        <img src="{{ url_for('static', filename='images/interview.png') }}"
-             alt="Interview Illustration">
-
-    </div>
-
-</section>
-
-</body>
+        <div class="feature-card">
+          <div class="icon">📝</div>
+          <h3>Aptitude Practice</h3>
+          <p>Solve aptitude questions and track your performance.</p>
+        </div>
+      </div>
+    </section>
+  </body>
 </html>
