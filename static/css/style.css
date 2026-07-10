@@ -4,6 +4,17 @@
 @import url("features.css");
 @import url("footer.css");
 @import url("responsive.css");
+@import url("about.css");
+@import url("cta.css");
+
+:root {
+    --primary-color: #2563EB;
+    --secondary-color: #1E3A8A;
+    --accent-color: #60A5FA;
+    --background-color: #F8FAFC;
+    --text-color: #1F2937;
+    --white: #FFFFFF;
+}
 
 /* Reset browser default spacing */
 * {
@@ -16,6 +27,7 @@
 body {
   font-family: Arial, Helvetica, sans-serif;
   background: #f4f7fb;
+  /*background: var(--primary-color);*/
 }
 
 /* Navigation bar */

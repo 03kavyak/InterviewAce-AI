@@ -1,0 +1,14 @@
+.footer {
+  background: #1e293b;
+  color: white;
+  text-align: center;
+  padding: 40px;
+}
+
+.footer h3 {
+  margin-bottom: 15px;
+}
+
+.footer p {
+  margin: 8px 0;
+}
