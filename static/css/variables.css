@@ -1,0 +1,49 @@
+/* ===========================================
+   InterviewAce AI Design System
+=========================================== */
+
+:root {
+  /* Brand Colors */
+  --primary: #6d28d9;
+  --primary-dark: #4c1d95;
+  --accent: #c084fc;
+
+  /* Background */
+  --background: #f8f5ff;
+  --surface: #ffffff;
+
+  /* Text */
+  --heading: #22104a;
+  --text: #5b5b73;
+
+  /* Status */
+  --success: #10b981;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+
+  /* Border */
+  --border: #e9d5ff;
+
+  /* Shadow */
+  --shadow: 0 10px 25px rgba(109, 40, 217, 0.15);
+
+  /* Border Radius */
+  --radius: 14px;
+}
+
+
+/*
+
+| Variable         | Use For               | Example                                 |
+| ---------------- | --------------------- | --------------------------------------- |
+| `--primary`      | Main brand color      | Navbar, Primary Button, CTA background  |
+| `--primary-dark` | Hover states          | Button hover, Navbar hover background   |
+| `--accent`       | Highlights            | Link hover, icons, active menu, borders |
+| `--background`   | Whole page background | `body`, light sections                  |
+| `--surface`      | Cards and white areas | Feature cards, forms, dashboard cards   |
+| `--heading`      | Headings              | `h1`, `h2`, `h3`                        |
+| `--text`         | Normal text           | Paragraphs, descriptions                |
+| `--border`       | Borders               | Card borders, input fields              |
+| `--shadow`       | Box shadows           | Cards, buttons                          |
+
+*/

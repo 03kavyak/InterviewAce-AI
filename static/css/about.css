@@ -3,7 +3,7 @@
   justify-content: space-between;
   align-items: center;
   padding: 80px 60px;
-  background: #f8fafc;
+  background: var(--background);
 }
 
 .about-image {
@@ -23,13 +23,13 @@
 .about-content h2 {
   font-size: 40px;
   margin-bottom: 20px;
-  color: #1e293b;
+  color: var(--heading);
 }
 
 .about-content p {
   font-size: 18px;
   line-height: 1.8;
-  color: #555;
+  color: var(--text);
   margin-bottom: 20px;
 }
 

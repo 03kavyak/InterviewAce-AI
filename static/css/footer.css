@@ -1,6 +1,6 @@
 .footer {
-  background: #1e293b;
-  color: white;
+  background: var(--primary-dark);
+  color: var(--surface);
   text-align: center;
   padding: 40px;
 }

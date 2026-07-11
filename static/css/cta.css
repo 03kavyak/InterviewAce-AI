@@ -1,6 +1,6 @@
 .cta {
-  background: #2563eb;
-  color: white;
+  background: var(--primary);
+  color: var(--surface);
   text-align: center;
   padding: 80px 40px;
 }
