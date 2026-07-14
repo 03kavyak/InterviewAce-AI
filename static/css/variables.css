@@ -4,17 +4,21 @@
 
 :root {
   /* Brand Colors */
-  --primary: #6d28d9;
-  --primary-dark: #4c1d95;
+  --primary: #7c3aed;
+  --primary-dark: #5b21b6;
+  --primary-light: #a855f7;
   --accent: #c084fc;
 
   /* Background */
-  --background: #f8f5ff;
+  --background: #8565f0;
+  --navbar-bg: #120d24;
+  --card-bg: #18122b;
   --surface: #ffffff;
 
   /* Text */
   --heading: #22104a;
-  --text: #5b5b73;
+  --text-color:#ffffff;
+  --text-secondary: #b7b3c9;
 
   /* Status */
   --success: #10b981;
@@ -22,15 +26,19 @@
   --danger: #ef4444;
 
   /* Border */
-  --border: #e9d5ff;
+  --border-color: #2e2450;
+
+  --button-color: #7c3aed;
+  --button-hover: #9355f9;
 
   /* Shadow */
   --shadow: 0 10px 25px rgba(109, 40, 217, 0.15);
+  --shadow-color: rgba(124, 58, 237, 0.25);
 
   /* Border Radius */
-  --radius: 14px;
+  --radius: 18px;
+  --transition: 0.3s ease;
 }
-
 
 /*
 
@@ -47,3 +55,5 @@
 | `--shadow`       | Box shadows           | Cards, buttons                          |
 
 */
+
+

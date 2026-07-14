@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/variables.css') }}"
+    />
+
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/dashboard.css') }}"
+    />
+  </head>
+
+  <body>
+    <nav>
+      <h2>InterviewAce AI</h2>
+
+      <a href="/logout">Logout</a>
+    </nav>
+
+    <main>
+      <h1>Welcome, {{ user_name }}</h1>
+
+      <div class="cards">
+        <div class="card">
+          <h3>Resume Analyzer</h3>
+          <p>Analyze your resume using AI.</p>
+        </div>
+
+        <div class="card">
+          <h3>AI Mock Interview</h3>
+          <p>Practice interview questions.</p>
+        </div>
+
+        <div class="card">
+          <h3>Aptitude Test</h3>
+          <p>Improve your problem-solving skills.</p>
+        </div>
+
+        <div class="card">
+          <h3>Interview History</h3>
+          <p>View your previous attempts.</p>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
