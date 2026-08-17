@@ -1,0 +1,153 @@
+/* ==========================================
+   Resume Analyzer
+========================================== */
+
+body {
+    margin: 0;
+
+    padding: 0;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: var(--background-color);
+
+    color: var(--text-color);
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+
+/* ==========================================
+   Resume Container
+========================================== */
+
+.resume-container {
+    width: 90%;
+
+    max-width: 650px;
+
+    background: var(--card-bg);
+
+    padding: 40px;
+
+    border-radius: var(--radius);
+
+    border: 1px solid var(--border-color);
+
+    text-align: center;
+
+    box-shadow: var(--shadow);
+}
+
+
+.resume-container h1 {
+    color: var(--text-color);
+
+    margin-bottom: 15px;
+}
+
+
+.resume-container p {
+    color: var(--text-secondary);
+
+    margin-bottom: 30px;
+
+    line-height: 1.6;
+}
+
+
+/* ==========================================
+   File Input
+========================================== */
+
+input[type="file"] {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 12px;
+
+    margin-bottom: 25px;
+
+    color: var(--text-secondary);
+
+    border: 1px solid var(--border-color);
+
+    border-radius: 12px;
+
+    background: #221a3a;
+}
+
+
+/* ==========================================
+   Textarea
+========================================== */
+
+textarea {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 15px;
+
+    border-radius: 12px;
+
+    border: 1px solid var(--border-color);
+
+    background: #221a3a;
+
+    color: var(--text-color);
+
+    resize: vertical;
+
+    margin-top: 10px;
+
+    outline: none;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+textarea:focus {
+    border-color: var(--primary-light);
+
+    box-shadow: 0 0 10px var(--shadow-color);
+}
+
+
+/* ==========================================
+   Button
+========================================== */
+
+button {
+    background: var(--button-color);
+
+    color: white;
+
+    border: none;
+
+    padding: 15px 30px;
+
+    border-radius: var(--radius);
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    transition: var(--transition);
+}
+
+
+button:hover {
+    background: var(--button-hover);
+
+    transform: translateY(-2px);
+}

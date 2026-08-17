@@ -1,34 +1,109 @@
+/* ==========================================
+   Features Section
+========================================== */
+
 .features {
-  padding: 80px 60px;
-  background: var(--primary);
+    padding: 80px 40px;
+
+    background: var(--navbar-bg);
+
+    border-top: 1px solid var(--border-color);
+
+    border-bottom: 1px solid var(--border-color);
 }
+
+
+/* Heading */
 
 .features h2 {
-  text-align: center;
-  font-size: 40px;
-  margin-bottom: 50px;
-  color: var(--heading);
+    text-align: center;
+
+    color: var(--text-color);
+
+    font-size: 36px;
+
+    margin-bottom: 15px;
 }
+
+
+.features-intro {
+    max-width: 700px;
+
+    margin: 0 auto 45px;
+
+    text-align: center;
+
+    color: var(--text-secondary);
+
+    line-height: 1.7;
+}
+
+
+/* Feature Grid */
 
 .features-container {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 30px;
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
 }
+
+
+/* Feature Card */
 
 .feature-card {
-  background: var(--surface);
-  padding: 30px;
-  border-radius: 15px;
-  box-shadow: var(--shadow);
-  transition: 0.3s;
+    background: var(--card-bg);
+
+    border: 1px solid var(--border-color);
+
+    border-radius: var(--radius);
+
+    padding: 30px;
+
+    transition: var(--transition);
 }
+
 
 .feature-card:hover {
-  transform: translateY(-8px);
+    transform: translateY(-6px);
+
+    border-color: var(--primary-light);
+
+    box-shadow: 0 12px 30px rgba(124, 58, 237, 0.15);
 }
 
+
+/* Icon */
+
 .icon {
-  font-size: 50px;
-  margin-bottom: 20px;
+    font-size: 40px;
+
+    margin-bottom: 20px;
+}
+
+
+/* Heading */
+
+.feature-card h3 {
+    color: var(--text-color);
+
+    font-size: 21px;
+
+    margin-bottom: 12px;
+}
+
+
+/* Description */
+
+.feature-card p {
+    color: var(--text-secondary);
+
+    line-height: 1.7;
+
+    font-size: 15px;
 }

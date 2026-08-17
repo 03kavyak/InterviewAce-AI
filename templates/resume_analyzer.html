@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Resume Analyzer | InterviewAce AI</title>
+
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/variables.css') }}"
+    />
+
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/resume_analyzer.css') }}"
+    />
+  </head>
+
+  <body>
+    <div class="resume-container">
+      <h1>📄 Resume Analyzer</h1>
+
+      <p>Upload your resume and receive AI-powered feedback.</p>
+
+      <form
+        action="/resume-analyzer"
+        method="POST"
+        enctype="multipart/form-data"
+      >
+        <input type="file" name="resume" accept=".pdf" required />
+
+        <button type="submit">Upload Resume</button>
+      </form>
+      <div class="form-group">
+        <label>Paste Job Description (Optional)</label>
+
+        <textarea
+          name="job_description"
+          rows="10"
+          placeholder="Paste the job description here..."
+        ></textarea>
+      </div>
+    </div>
+  </body>
+</html>

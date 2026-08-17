@@ -3,7 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Dashboard</title>
+    <title>Dashboard | InterviewAce AI</title>
+
     <link
       rel="stylesheet"
       href="{{ url_for('static', filename='css/variables.css') }}"
@@ -16,36 +17,115 @@
   </head>
 
   <body>
-    <nav>
+    <!-- ================= Navbar ================= -->
+
+    <nav class="dashboard-navbar">
       <h2>InterviewAce AI</h2>
 
-      <a href="/logout">Logout</a>
+      <div class="nav-right">
+        <span>Welcome, {{ user_name }}</span>
+
+        <a href="/logout">Logout</a>
+      </div>
     </nav>
 
+    <!-- ================= Hero Section ================= -->
+
     <main>
-      <h1>Welcome, {{ user_name }}</h1>
+      <section class="hero">
+        <h1>👋 Welcome Back, {{ user_name }}</h1>
 
-      <div class="cards">
-        <div class="card">
-          <h3>Resume Analyzer</h3>
-          <p>Analyze your resume using AI.</p>
+        <h3>AI-Powered Resume Analysis Platform</h3>
+
+        <p>
+          Analyze your resume to improve its ATS score, identify technical
+          skills, compare it with a job description and generate interview
+          questions based on your profile.
+        </p>
+
+        <a href="/resume-analyzer">
+          <button class="hero-btn">📄 Analyze Resume</button>
+        </a>
+      </section>
+    </main>
+
+    <!-- ================= Features ================= -->
+
+    <section class="features">
+      <div class="feature-card">
+        <h2>✨ What InterviewAce AI Offers</h2>
+
+        <ul class="feature-list">
+          <li>✔ Resume PDF Upload</li>
+
+          <li>✔ Resume Text Extraction</li>
+
+          <li>✔ ATS Score Analysis</li>
+
+          <li>✔ Technical Skill Detection</li>
+
+          <li>✔ Missing Skill Suggestions</li>
+
+          <li>✔ Job Description Matching</li>
+
+          <li>✔ Interview Question Generation</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= Workflow ================= -->
+
+    <section class="workflow">
+      <h2>How InterviewAce AI Works</h2>
+
+      <div class="workflow-container">
+        <div class="workflow-step">
+          <div class="workflow-icon">📄</div>
+
+          <p>Upload Resume</p>
         </div>
 
-        <div class="card">
-          <h3>AI Mock Interview</h3>
-          <p>Practice interview questions.</p>
+        <div class="arrow">→</div>
+
+        <div class="workflow-step">
+          <div class="workflow-icon">📑</div>
+
+          <p>Extract Resume Text</p>
         </div>
 
-        <div class="card">
-          <h3>Aptitude Test</h3>
-          <p>Improve your problem-solving skills.</p>
+        <div class="arrow">→</div>
+
+        <div class="workflow-step">
+          <div class="workflow-icon">📊</div>
+
+          <p>Analyze Resume</p>
         </div>
 
-        <div class="card">
-          <h3>Interview History</h3>
-          <p>View your previous attempts.</p>
+        <div class="arrow">→</div>
+
+        <div class="workflow-step">
+          <div class="workflow-icon">🎯</div>
+
+          <p>ATS & Job Match</p>
+        </div>
+
+        <div class="arrow">→</div>
+
+        <div class="workflow-step">
+          <div class="workflow-icon">💡</div>
+
+          <p>Interview Questions</p>
         </div>
       </div>
-    </main>
+    </section>
+
+    <!-- ================= Footer ================= -->
+
+    <footer class="dashboard-footer">
+      <p>
+        © 2026 InterviewAce AI | Resume Analysis & Interview Preparation
+        Platform
+      </p>
+    </footer>
   </body>
 </html>

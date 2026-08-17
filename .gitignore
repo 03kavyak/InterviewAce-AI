@@ -5,16 +5,27 @@ __pycache__/
 
 # Virtual environment
 venv/
-.env
+.venv/
 
-# Flask
+# Environment variables
+.env
+.env.*
+
+# Flask / SQLite
 instance/
+*.db
+
+# Uploaded files
+uploads/
 
 # VS Code
 .vscode/
 
 # macOS
 .DS_Store
+
+# Windows
+Thumbs.db
 
 # Logs
 *.log

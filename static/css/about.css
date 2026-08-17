@@ -1,43 +1,118 @@
+/* ==========================================
+   About Section
+========================================== */
+
 .about {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 80px 60px;
-  background: var(--background);
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 90px 40px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 70px;
 }
+
+
+/* About Visual */
 
 .about-image {
-  width: 45%;
-  text-align: center;
+    flex: 1;
+
+    display: flex;
+
+    justify-content: center;
 }
 
-.about-image img {
-  width: 100%;
-  max-width: 450px;
+
+.about-card {
+    width: 320px;
+
+    padding: 45px 30px;
+
+    text-align: center;
+
+    background: var(--card-bg);
+
+    border: 1px solid var(--border-color);
+
+    border-radius: 20px;
+
+    box-shadow: 0 15px 35px rgba(124, 58, 237, 0.12);
 }
+
+
+.about-icon {
+    font-size: 60px;
+
+    margin-bottom: 20px;
+}
+
+
+.about-card h3 {
+    color: var(--primary-light);
+
+    font-size: 24px;
+
+    margin-bottom: 10px;
+}
+
+
+.about-card p {
+    color: var(--text-secondary);
+}
+
+
+/* About Content */
 
 .about-content {
-  width: 50%;
+    flex: 1;
 }
+
 
 .about-content h2 {
-  font-size: 40px;
-  margin-bottom: 20px;
-  color: var(--heading);
+    color: var(--text-color);
+
+    font-size: 36px;
+
+    margin-bottom: 20px;
 }
+
 
 .about-content p {
-  font-size: 18px;
-  line-height: 1.8;
-  color: var(--text);
-  margin-bottom: 20px;
+    color: var(--text-secondary);
+
+    font-size: 16px;
+
+    line-height: 1.8;
+
+    margin-bottom: 18px;
 }
+
+
+/* About List */
 
 .about-content ul {
-  list-style: none;
+    list-style: none;
+
+    padding: 0;
+
+    margin-top: 25px;
 }
 
+
 .about-content li {
-  margin-bottom: 15px;
-  font-size: 18px;
+    color: var(--text-secondary);
+
+    padding: 10px 0;
+
+    border-bottom: 1px solid var(--border-color);
+}
+
+
+.about-content li:last-child {
+    border-bottom: none;
 }

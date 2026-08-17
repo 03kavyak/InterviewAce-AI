@@ -1,14 +1,29 @@
+/* ==========================================
+   Footer
+========================================== */
+
 .footer {
-  background: var(--primary-dark);
-  color: var(--surface);
-  text-align: center;
-  padding: 40px;
+    text-align: center;
+
+    padding: 35px 20px;
+
+    background: var(--navbar-bg);
+
+    border-top: 1px solid var(--border-color);
 }
+
 
 .footer h3 {
-  margin-bottom: 15px;
+    color: var(--primary-light);
+
+    margin-bottom: 12px;
 }
 
+
 .footer p {
-  margin: 8px 0;
+    color: var(--text-secondary);
+
+    margin: 7px 0;
+
+    font-size: 14px;
 }

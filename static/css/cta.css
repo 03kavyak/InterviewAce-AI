@@ -1,33 +1,63 @@
+/* ==========================================
+   CTA Section
+========================================== */
+
 .cta {
-  background: var(--primary);
-  color: var(--surface);
-  text-align: center;
-  padding: 80px 40px;
+    text-align: center;
+
+    padding: 75px 40px;
+
+    background: var(--navbar-bg);
+
+    border-top: 1px solid var(--border-color);
+
+    border-bottom: 1px solid var(--border-color);
 }
+
 
 .cta h2 {
-  font-size: 40px;
-  margin-bottom: 20px;
+    color: var(--text-color);
+
+    font-size: 34px;
+
+    margin-bottom: 18px;
 }
+
 
 .cta p {
-  font-size: 20px;
-  margin-bottom: 35px;
-  line-height: 1.7;
+    max-width: 650px;
+
+    margin: 0 auto 30px;
+
+    color: var(--text-secondary);
+
+    line-height: 1.7;
+
+    font-size: 17px;
 }
+
 
 .cta-button {
-  display: inline-block;
-  background: white;
-  color: #2563eb;
-  padding: 15px 35px;
-  text-decoration: none;
-  border-radius: 10px;
-  font-weight: bold;
-  transition: 0.3s;
+    display: inline-block;
+
+    padding: 14px 30px;
+
+    background: var(--button-color);
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: var(--radius);
+
+    font-weight: 600;
+
+    transition: var(--transition);
 }
 
+
 .cta-button:hover {
-  background: #ffd43b;
-  color: black;
+    background: var(--button-hover);
+
+    transform: translateY(-2px);
 }

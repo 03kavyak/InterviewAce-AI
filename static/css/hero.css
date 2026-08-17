@@ -1,61 +1,161 @@
-/* Hero Section */
+/* ==========================================
+   Hero Section
+========================================== */
 
 .hero {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 80px 60px;
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 60px;
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 90px 40px;
 }
+
+
+/* Hero Content */
 
 .hero-content {
-  width: 50%;
+    flex: 1;
+
+    max-width: 650px;
 }
+
 
 .hero-content h1 {
-  font-size: 48px;
-  color: var(--heading);
-  margin-bottom: 20px;
+    color: var(--text-color);
+
+    font-size: 48px;
+
+    line-height: 1.2;
+
+    margin-bottom: 25px;
 }
+
 
 .hero-content p {
-  font-size: 20px;
-  color: var(--text);
-  line-height: 1.6;
+    color: var(--text-secondary);
+
+    font-size: 18px;
+
+    line-height: 1.8;
+
+    margin-bottom: 30px;
 }
+
+
+/* Buttons */
 
 .hero-buttons {
-  margin-top: 30px;
+    display: flex;
+
+    gap: 15px;
+
+    align-items: center;
 }
+
 
 .btn {
-  text-decoration: none;
-  padding: 14px 30px;
-  border-radius: 8px;
-  font-weight: bold;
-  display: inline-block;
-  margin-right: 15px;
+    display: inline-block;
+
+    padding: 14px 28px;
+
+    border-radius: var(--radius);
+
+    text-decoration: none;
+
+    font-weight: 600;
+
+    transition: var(--transition);
 }
+
+
+/* Primary Button */
 
 .primary-btn {
-  background: var(--primary);
-  color: var(--surface);
+    background: var(--button-color);
+
+    color: white;
 }
 
-.primary-btn:hover{
-    background:var(--primary-dark);
+
+.primary-btn:hover {
+    background: var(--button-hover);
+
+    transform: translateY(-2px);
 }
+
+
+/* Secondary Button */
 
 .secondary-btn {
-  border: 2px solid var(--primary);
-  color: var(--primary);
+    border: 1px solid var(--primary-light);
+
+    color: var(--primary-light);
 }
+
+
+.secondary-btn:hover {
+    background: var(--primary-light);
+
+    color: white;
+}
+
+
+/* Hero Visual */
 
 .hero-image {
-  width: 45%;
-  text-align: center;
+    flex: 1;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
 }
 
-.hero-image img {
-  width: 100%;
-  max-width: 450px;
+
+.hero-card {
+    width: 320px;
+
+    padding: 40px 30px;
+
+    text-align: center;
+
+    background: var(--card-bg);
+
+    border: 1px solid var(--border-color);
+
+    border-radius: 20px;
+
+    box-shadow: 0 15px 35px rgba(124, 58, 237, 0.15);
+}
+
+
+.hero-card-icon {
+    font-size: 60px;
+
+    margin-bottom: 20px;
+}
+
+
+.hero-card h3 {
+    color: var(--primary-light);
+
+    font-size: 24px;
+
+    margin-bottom: 12px;
+}
+
+
+.hero-card p {
+    color: var(--text-secondary);
+
+    line-height: 1.6;
 }

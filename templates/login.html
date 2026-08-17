@@ -3,7 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+
+    <title>Login | InterviewAce AI</title>
+
     <link
       rel="stylesheet"
       href="{{ url_for('static', filename='css/variables.css') }}"
@@ -14,36 +16,44 @@
       href="{{ url_for('static', filename='css/login.css') }}"
     />
   </head>
+
   <body>
-    <body>
-      <div class="login-container">
-        <div class="login-card">
-          <h1>InterviewAce AI</h1>
+    <div class="login-container">
+      <div class="login-card">
+        <h1>InterviewAce AI</h1>
 
-          <p>Practice. Improve. Get Hired.</p>
+        <p class="tagline">Analyze. Improve. Get Hired.</p>
 
-          <h2>Login</h2>
+        <h2>Login</h2>
 
-          <form action="/login" method="POST">
-            <input type="email" name="email" placeholder="Email" required />
+        {% if error %}
+        <div class="error-message">{{ error }}</div>
+        {% endif %}
 
-            <input
-              type="password"
-              name="password"
-              placeholder="Password"
-              required
-            />
+        <form action="/login" method="POST">
+          <input
+            type="email"
+            name="email"
+            placeholder="Email Address"
+            required
+          />
 
-            <button type="submit">Login</button>
-          </form>
+          <input
+            type="password"
+            name="password"
+            placeholder="Password"
+            required
+          />
 
-          <p>
-            Don't have an account?
+          <button type="submit">Login</button>
+        </form>
 
-            <a href="/register"> Register </a>
-          </p>
-        </div>
+        <p class="register-link">
+          Don't have an account?
+
+          <a href="/register"> Register </a>
+        </p>
       </div>
-    </body>
+    </div>
   </body>
 </html>

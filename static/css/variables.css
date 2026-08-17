@@ -1,59 +1,94 @@
-/* ===========================================
-   InterviewAce AI Design System
-=========================================== */
+/* ==========================================
+   InterviewAce AI - Final Design System
+========================================== */
 
 :root {
-  /* Brand Colors */
-  --primary: #7c3aed;
-  --primary-dark: #5b21b6;
-  --primary-light: #a855f7;
-  --accent: #c084fc;
 
-  /* Background */
-  --background: #8565f0;
-  --navbar-bg: #120d24;
-  --card-bg: #18122b;
-  --surface: #ffffff;
+    /* ==========================================
+       Brand Colors
+    ========================================== */
 
-  /* Text */
-  --heading: #22104a;
-  --text-color:#ffffff;
-  --text-secondary: #b7b3c9;
+    --primary: #7c3aed;
+    --primary-dark: #5b21b6;
+    --primary-light: #a855f7;
+    --accent: #c084fc;
 
-  /* Status */
-  --success: #10b981;
-  --warning: #f59e0b;
-  --danger: #ef4444;
 
-  /* Border */
-  --border-color: #2e2450;
+    /* Compatibility */
 
-  --button-color: #7c3aed;
-  --button-hover: #9355f9;
+    --primary-color: #7c3aed;
 
-  /* Shadow */
-  --shadow: 0 10px 25px rgba(109, 40, 217, 0.15);
-  --shadow-color: rgba(124, 58, 237, 0.25);
 
-  /* Border Radius */
-  --radius: 18px;
-  --transition: 0.3s ease;
+    /* ==========================================
+       Background
+    ========================================== */
+
+    --background-color: #0f0b1f;
+
+    --navbar-bg: #120d24;
+
+    --card-bg: #18122b;
+
+    --surface: #ffffff;
+
+
+    /* ==========================================
+       Text
+    ========================================== */
+
+    --text-color: #f8f7ff;
+
+    --text-secondary: #b7b3c9;
+
+    --heading: #f8f7ff;
+
+
+    /* ==========================================
+       Status
+    ========================================== */
+
+    --success: #22c55e;
+
+    --warning: #f59e0b;
+
+    --danger: #ef4444;
+
+
+    /* ==========================================
+       Border
+    ========================================== */
+
+    --border-color: #2e2450;
+
+
+    /* ==========================================
+       Buttons
+    ========================================== */
+
+    --button-color: #7c3aed;
+
+    --button-hover: #6d28d9;
+
+
+    /* ==========================================
+       Shadows
+    ========================================== */
+
+    --shadow: 0 10px 25px rgba(124, 58, 237, 0.15);
+
+    --shadow-color: rgba(124, 58, 237, 0.25);
+
+
+    /* ==========================================
+       Radius
+    ========================================== */
+
+    --radius: 18px;
+
+
+    /* ==========================================
+       Transition
+    ========================================== */
+
+    --transition: 0.3s ease;
 }
-
-/*
-
-| Variable         | Use For               | Example                                 |
-| ---------------- | --------------------- | --------------------------------------- |
-| `--primary`      | Main brand color      | Navbar, Primary Button, CTA background  |
-| `--primary-dark` | Hover states          | Button hover, Navbar hover background   |
-| `--accent`       | Highlights            | Link hover, icons, active menu, borders |
-| `--background`   | Whole page background | `body`, light sections                  |
-| `--surface`      | Cards and white areas | Feature cards, forms, dashboard cards   |
-| `--heading`      | Headings              | `h1`, `h2`, `h3`                        |
-| `--text`         | Normal text           | Paragraphs, descriptions                |
-| `--border`       | Borders               | Card borders, input fields              |
-| `--shadow`       | Box shadows           | Cards, buttons                          |
-
-*/
-
-

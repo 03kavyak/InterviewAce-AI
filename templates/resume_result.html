@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Resume Result | InterviewAce AI</title>
+
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/variables.css') }}"
+    />
+
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/resume_result.css') }}"
+    />
+  </head>
+
+  <body>
+    <div class="result-container">
+      <div class="page-header">
+        <h1>📄 Resume Analysis Report</h1>
+        <p>AI-powered ATS Resume Evaluation</p>
+      </div>
+
+      <div class="cards-container">
+        <div class="score-card">
+          <h2>{{ score }}/100</h2>
+          <p>Resume Score</p>
+          <span>{{ status }}</span>
+        </div>
+
+        <div class="score-card">
+          <h2>{{ match_percentage }}%</h2>
+          <p>Job Match</p>
+        </div>
+
+        <div class="score-card">
+          <h2>{{ results["ATS Match"] }}%</h2>
+          <p>ATS Match</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <h3>✅ Matched Skills</h3>
+        <div class="skill-container">
+          {% for skill in matched %}
+          <span class="skill-badge"> {{ skill }} </span>
+          {% endfor %}
+        </div>
+      </div>
+
+      <div class="section">
+        <h3>✅ Missing Skills</h3>
+        <div class="skill-container">
+          {% for skill in missing %}
+          <span class="missing-badge"> {{ skill }} </span>
+          {% endfor %}
+        </div>
+      </div>
+
+      <div class="section">
+        <h3>Analysis</h3>
+        <div class="analysis-grid">
+          {% for item, status in results.items() %} {% if item != "ATS Match" %}
+          <div class="analysis-card">
+            {% if item == "Skills" %}
+            <strong>Skills Found:</strong>
+            {% if status %}
+            <div class="skill-container">
+              {% for skill in status %}
+              <span class="skill-badge"> {{ skill }} </span>
+              {% endfor %}
+            </div>
+            {% else %} No skills found {% endif %} {% elif item == "Word Count"
+            %}
+            <strong>Word Count:</strong> {{ status }} {% elif item ==
+            "Achievements" %} {% if status %} ✅ Achievements Found {% else %}
+            ❌ Achievements Missing {% endif %} {% else %} {% if status %} ✅ {{
+            item }} {% else %} ❌ {{ item }} {% endif %} {% endif %}
+          </div>
+          {% endif %} {% endfor %}
+        </div>
+      </div>
+
+      <div class="section">
+        <h3>Suggestions</h3>
+        <div class="suggestions">
+          {% for suggestion in suggestions %}
+          <div class="suggestion-card">💡 {{ suggestion }}</div>
+          {% endfor %}
+        </div>
+
+        <h3>Recommended Skills</h3>
+        <div class="skill-container">
+          {% for skill in results["Missing Skills"] %}
+          <span class="recommended-badge"> {{ skill }} </span>
+          {% endfor %}
+        </div>
+      </div>
+
+      <div class="section">
+        <h3>Interview Questions</h3>
+        <div class="question-container">
+          {% for question in questions %}
+          <div class="question-card">
+            <div class="question-number">Question {{ loop.index }}</div>
+            <p>{{ question }}</p>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+
+      <div class="section">
+        <h3>Extracted Resume Text</h3>
+        <div class="resume-text">
+          <div class="resume-box">
+            <pre>{{ resume_text }}</pre>
+          </div>
+        </div>
+      </div>
+
+      <div class="button-container">
+        <a href="/resume-analyzer">
+          <button class="upload-btn">Upload Another Resume</button>
+        </a>
+      </div>
+    </div>
+  </body>
+</html>

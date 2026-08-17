@@ -1,38 +1,57 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>AI Interview Preparation Platform</title>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>InterviewAce AI</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
     <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
     <link
-      rel="stylesheet"
-      href="{{ url_for('static', filename='css/style.css') }}"
-    />
-  </head>
-  <body>
-    <!-- Navbar section -->
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='css/style.css') }}"
+    >
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
     {% include 'components/navbar.html' %}
 
-    <!-- Hero section-->
+    <!-- Hero -->
     {% include 'components/hero.html' %}
 
-    <!-- Features section-->
+    <!-- Features -->
     {% include 'components/features.html' %}
 
-    <!-- About section-->
+    <!-- About -->
     {% include 'components/about.html' %}
 
-    <!-- CTA section-->
+    <!-- CTA -->
     {% include 'components/cta.html' %}
 
-    <!-- Footer section-->
+    <!-- Footer -->
     {% include 'components/footer.html' %}
-  </body>
+
+</body>
+
 </html>

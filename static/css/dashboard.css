@@ -1,0 +1,312 @@
+/* ===========================================
+   Dashboard Page
+=========================================== */
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--background-color);
+  color: var(--text-color);
+}
+
+/* ===========================================
+   Navbar
+=========================================== */
+
+.dashboard-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 18px 60px;
+
+  background: var(--navbar-bg);
+
+  border-bottom: 1px solid var(--border-color);
+}
+
+.dashboard-navbar h2 {
+  color: var(--primary-light);
+  margin: 0;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-right span {
+  color: var(--text-color);
+  font-weight: 600;
+}
+
+.nav-right a {
+  text-decoration: none;
+  background: var(--button-color);
+  color: white;
+
+  padding: 10px 20px;
+
+  border-radius: var(--radius);
+
+  transition: var(--transition);
+}
+
+.nav-right a:hover {
+  background: var(--button-hover);
+}
+
+/* ===========================================
+   Hero Section
+=========================================== */
+
+main {
+  padding: 50px 40px 20px;
+}
+
+.hero {
+  max-width: 1100px;
+
+  margin: auto;
+
+  text-align: center;
+
+  background: var(--card-bg);
+
+  border: 1px solid var(--border-color);
+
+  border-radius: var(--radius);
+
+  padding: 60px 40px;
+
+  box-shadow: 0 15px 35px rgba(124, 58, 237, 0.15);
+}
+
+.hero h1 {
+  font-size: 42px;
+
+  color: var(--text-color);
+
+  margin-bottom: 15px;
+}
+
+.hero h3 {
+  color: var(--primary-light);
+
+  font-size: 28px;
+
+  margin-bottom: 20px;
+}
+
+.hero p {
+  color: var(--text-secondary);
+
+  line-height: 1.8;
+
+  font-size: 18px;
+
+  max-width: 850px;
+
+  margin: auto auto 35px;
+}
+
+.hero-btn {
+  background: var(--button-color);
+
+  color: white;
+
+  border: none;
+
+  padding: 16px 35px;
+
+  border-radius: var(--radius);
+
+  cursor: pointer;
+
+  font-size: 17px;
+
+  transition: var(--transition);
+}
+
+.hero-btn:hover {
+  background: var(--button-hover);
+
+  transform: translateY(-3px);
+}
+
+/* ===========================================
+   Features
+=========================================== */
+
+.features {
+  width: 90%;
+
+  max-width: 1100px;
+
+  margin: 50px auto;
+}
+
+.feature-card {
+  background: var(--card-bg);
+
+  border: 1px solid var(--border-color);
+
+  border-radius: var(--radius);
+
+  padding: 35px;
+
+  box-shadow: 0 15px 35px rgba(124, 58, 237, 0.12);
+}
+
+.feature-card h2 {
+  color: var(--primary-light);
+
+  text-align: center;
+
+  margin-bottom: 30px;
+}
+
+.feature-list {
+  list-style: none;
+
+  padding: 0;
+
+  margin: 0;
+}
+
+.feature-list li {
+  padding: 16px 0;
+
+  border-bottom: 1px solid var(--border-color);
+
+  color: var(--text-secondary);
+
+  font-size: 17px;
+}
+
+.feature-list li:last-child {
+  border-bottom: none;
+}
+
+/* ===========================================
+   Workflow
+=========================================== */
+
+.workflow {
+  width: 90%;
+
+  max-width: 1200px;
+
+  margin: 60px auto;
+
+  text-align: center;
+}
+
+.workflow h2 {
+  color: var(--primary-light);
+
+  margin-bottom: 40px;
+}
+
+.workflow-container {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  gap: 20px;
+
+  flex-wrap: wrap;
+}
+
+.workflow-step {
+  flex: 1;
+
+  min-width: 170px;
+
+  background: var(--card-bg);
+
+  border: 1px solid var(--border-color);
+
+  border-radius: 15px;
+
+  padding: 25px;
+
+  transition: var(--transition);
+}
+
+.workflow-step:hover {
+  transform: translateY(-5px);
+
+  box-shadow: 0 15px 35px rgba(124, 58, 237, 0.15);
+}
+
+.workflow-icon {
+  font-size: 38px;
+}
+
+.workflow-step p {
+  color: var(--text-secondary);
+
+  margin-top: 15px;
+
+  font-size: 16px;
+}
+
+.arrow {
+  font-size: 30px;
+
+  color: var(--primary-light);
+}
+
+/* ===========================================
+   Footer
+=========================================== */
+
+.dashboard-footer {
+  margin-top: 60px;
+
+  padding: 25px;
+
+  text-align: center;
+
+  border-top: 1px solid var(--border-color);
+
+  color: var(--text-secondary);
+}
+
+/* ===========================================
+   Responsive
+=========================================== */
+
+@media (max-width: 900px) {
+  .dashboard-navbar {
+    flex-direction: column;
+
+    gap: 20px;
+
+    padding: 20px;
+  }
+
+  .hero {
+    padding: 40px 25px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .hero h3 {
+    font-size: 24px;
+  }
+
+  .workflow-container {
+    flex-direction: column;
+  }
+
+  .arrow {
+    transform: rotate(90deg);
+  }
+}
